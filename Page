@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 基本 SEO Meta Tags -->
+    <title>電訊一站式登記站 | 網上行寬頻 1000M / 2500M 專屬優惠及安裝查詢</title>
+    <meta name="description" content="電訊一站式登記站為香港家庭提供穩定高速的網上行寬頻 1000M 及 2500M 光纖入屋服務、Wi-Fi 6/7 路由器配置及智能家居組合。支援私人屋苑、居屋及公屋優惠查詢，立即 WhatsApp 報價！">
+    <meta name="keywords" content="電訊一站式登記站, 網上行寬頻, 網上行, 香港寬頻, 光纖入屋, 1000M寬頻, 2500M寬頻, 家居寬頻優惠, 公屋寬頻, 居屋寬頻, 私樓寬頻, WiFi 6">
+    <meta name="author" content="電訊一站式登記站">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / 社交媒體分享預覽 -->
+    <meta property="og:title" content="電訊一站式登記站 | 網上行寬頻 1000M / 2500M 專屬優惠">
+    <meta property="og:description" content="全屋無死角極速上網體驗，專人一對一跟進網上行寬頻安裝及轉台優惠。立即查詢你屋苑嘅最新月費計劃！">
+    <meta property="og:type" content="website">
+
+    <style>
+        /* CSS 變數設定：高對比度、專業電訊科技藍白配色 */
+        :root {
+            --primary-color: #0052cc;      /* 專業深藍 (高對比) */
+            --primary-dark: #003d99;
+            --secondary-color: #00a3bf;    /* 科技青藍 */
+            --whatsapp-color: #1ebc57;     /* WhatsApp 綠 (調深以符合無障礙對比度) */
+            --whatsapp-dark: #159443;
+            --text-main: #172b4d;          /* 深炭灰主文字 */
+            --text-muted: #42526e;         /* 次要文字 */
+            --bg-light: #f4f7fa;           /* 淺灰藍背景 */
+            --bg-white: #ffffff;
+            --border-color: #dfe1e6;
+            --shadow-sm: 0 2px 8px rgba(9, 30, 66, 0.08);
+            --shadow-md: 0 8px 24px rgba(9, 30, 66, 0.12);
+            --radius: 12px;
+        }
+
+        /* 基礎重設與無障礙可讀性設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Microsoft JhengHei", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-white);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 鍵盤導航 Focus 提示 (無障礙設計) */
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+            outline: 3px solid #ff991f;
+            outline-offset: 2px;
+        }
+
+        /* 跳至主內容連結 (無障礙輔助) */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-color);
+            color: white;
+            padding: 8px 16px;
+            z-index: 1000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* 容器 */
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 導航列 */
+        header {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 900;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.92rem;
+            transition: color 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.75rem;
+            color: var(--text-main);
+            cursor: pointer;
+            padding: 4px 8px;
+        }
+
+        /* 按鈕樣式 */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--whatsapp-color);
+            color: #ffffff;
+        }
+        .btn-whatsapp:hover {
+            background-color: var(--whatsapp-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: #ffffff;
+        }
+
+        /* 1. 首頁 Hero 區塊 */
+        .hero {
+            background: linear-gradient(135deg, #002b6b 0%, #0052cc 60%, #008da6 100%);
+            color: #ffffff;
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: #e6f0ff;
+            margin-bottom: 32px;
+            max-width: 580px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.96);
+            color: var(--text-main);
+            padding: 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+        }
+
+        .hero-card h2 {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            margin-bottom: 16px;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 10px;
+        }
+
+        .hero-highlights {
+            list-style: none;
+        }
+
+        .hero-highlights li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-weight: 500;
+        }
+
+        .check-icon {
+            color: var(--whatsapp-color);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* 通用區塊標題 */
+        section {
+            padding: 72px 0;
+        }
+
+        section:nth-child(even) {
+            background-color: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 36px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--text-main);
+            margin-bottom: 12px;
+            font-weight: 800;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* 2. 服務介紹 (4 項服務卡片) */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 28px 24px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            background: #e6f0ff;
+            color: var(--primary-color);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 18px;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* 網速需求建議小測試區塊 */
+        .quiz-card {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .quiz-step {
+            margin-bottom: 24px;
+        }
+
+        .quiz-step-title {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+
+        .quiz-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+        }
+
+        .quiz-option-btn {
+            padding: 12px 16px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            background: var(--bg-white);
+            color: var(--text-main);
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .quiz-option-btn:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .quiz-option-btn.selected {
+            background: #e6f0ff;
+            border-color: var(--primary-color);
+            color: var(--primary-dark);
+            box-shadow: 0 0 0 1px var(--primary-color);
+        }
+
+        .quiz-result-box {
+            margin-top: 24px;
+            padding: 24px;
+            border-radius: 10px;
+            background: #f4f7fa;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .quiz-result-badge {
+            display: inline-block;
+            background: var(--primary-color);
+            color: #ffffff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 50px;
+            margin-bottom: 10px;
+        }
+
+        .quiz-result-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+
+        .quiz-result-desc {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            font-size: 0.98rem;
+        }
+
+        .quiz-result-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* 3. 屋苑類型篩選器 & 價錢／計劃表格 */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .filter-btn {
+            padding: 10px 22px;
+            border-radius: 50px;
+            border: 2px solid var(--border-color);
+            background-color: var(--bg-white);
+            color: var(--text-main);
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .filter-btn.active {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0, 82, 204, 0.25);
+        }
+
+        .filter-status-banner {
+            background-color: #e6f0ff;
+            border: 1px solid #b3d4ff;
+            color: #0747a6;
+            padding: 12px 18px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            background: var(--bg-white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 720px;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 18px 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        thead th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        tbody tr {
+            transition: background-color 0.15s ease;
+        }
+
+        tbody tr:hover {
+            background-color: #f8fbff;
+        }
+
+        .plan-badge {
+            display: inline-block;
+            background: #fffae6;
+            color: #974f0c;
+            border: 1px solid #ffe380;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-left: 6px;
+        }
+
+        .housing-tag {
+            display: inline-block;
+            background: #deebff;
+            color: #0747a6;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-top: 6px;
+        }
+
+        .price-tag {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        .price-sub {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .table-note {
+            margin-top: 14px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* 4. 關於我／公司 */
+        .about-box {
+            background: var(--bg-white);
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .about-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            color: var(--primary-color);
+        }
+
+        .about-content p {
+            margin-bottom: 16px;
+            color: var(--text-muted);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .stat-item {
+            background: var(--bg-light);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        /* 5. 常見問題 FAQ (手風琴摺疊) */
+        .faq-list {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-white);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            margin-bottom: 14px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            background: none;
+            border: none;
+            padding: 20px 24px;
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--text-main);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .faq-question:hover {
+            background-color: #f8fbff;
+        }
+
+        .faq-icon {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            transition: transform 0.25s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 24px;
+            color: var(--text-muted);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding-bottom: 20px;
+        }
+
+        /* 6. 聯絡我區塊 */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 36px;
+        }
+
+        .contact-info-card {
+            background: var(--bg-white);
+            padding: 32px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-info-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            margin-bottom: 18px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: var(--text-main);
+        }
+
+        .contact-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .map-placeholder {
+            margin-top: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        .map-placeholder iframe {
+            width: 100%;
+            height: 200px;
+            border: 0;
+            display: block;
+        }
+
+        /* 聯絡表單 */
+        .contact-form {
+            background: var(--bg-white);
+            padding: 32px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-form h3 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+
+        .contact-form > p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 22px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #b3bac5;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            color: var(--text-main);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary-color);
+        }
+
+        .form-feedback {
+            display: none;
+            margin-top: 16px;
+            padding: 16px;
+            border-radius: 8px;
+            background-color: #e3fcef;
+            color: #006644;
+            border: 1px solid #79f2c0;
+            font-weight: 600;
+        }
+
+        .form-feedback a {
+            display: inline-flex;
+            margin-top: 10px;
+        }
+
+        /* 頁尾 */
+        footer {
+            background-color: #091e42;
+            color: #b3bac5;
+            padding: 36px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        /* 懸浮 WhatsApp 按鈕 */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: var(--whatsapp-color);
+            color: #ffffff;
+            padding: 14px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+            text-decoration: none;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            z-index: 950;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .floating-whatsapp:hover {
+            background-color: var(--whatsapp-dark);
+            transform: scale(1.05);
+        }
+
+        /* 響應式設計 (平板及手機) */
+        @media (max-width: 960px) {
+            .hero-grid, .about-box, .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2.1rem;
+            }
+        }
+
+        @media (max-width: 820px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: var(--bg-white);
+                padding: 20px;
+                box-shadow: var(--shadow-md);
+                border-top: 1px solid var(--border-color);
+                gap: 16px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            section {
+                padding: 52px 0;
+            }
+
+            .hero {
+                padding: 52px 0;
+            }
+
+            .quiz-card {
+                padding: 22px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 無障礙設計：跳過導航列 -->
+    <a href="#main-content" class="skip-link">跳至主要內容</a>
+
+    <!-- 頂部導航列 -->
+    <header>
+        <div class="container navbar">
+            <a href="#home" class="logo" aria-label="電訊一站式登記站首頁">
+                <span aria-hidden="true">⚡</span> 電訊一站式登記站
+            </a>
+            <button class="mobile-menu-btn" id="menuBtn" aria-label="開啟或關閉主選單" aria-expanded="false">
+                ☰
+            </button>
+            <nav aria-label="主導航列">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">首頁</a></li>
+                    <li><a href="#services">服務介紹</a></li>
+                    <li><a href="#speed-quiz">網速小測試</a></li>
+                    <li><a href="#plans">月費計劃</a></li>
+                    <li><a href="#about">關於我們</a></li>
+                    <li><a href="#faq">常見問題</a></li>
+                    <li><a href="#contact">聯絡查詢</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 1. 首頁 Hero 區塊 -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="hero-badge">網上行寬頻・全港私人屋苑・居屋・公屋覆蓋查詢</span>
+                    <h1>電訊一站式登記站<br>網上行寬頻 1000M / 2500M 優惠</h1>
+                    <p>專為香港家庭度身訂造高速穩定上網方案。無論 4K 串流煲劇、低延遲電競定 Home Office 視像會議，專人一對一為你格價並安排最快上門安裝。</p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E7%B6%B2%E4%B8%8A%E8%A1%8C%E5%AF%AC%E9%A0%BB%E8%A8%88%E5%8A%83%E5%8F%8A%E5%B1%8B%E8%8B%91%E8%A6%86%E8%93%8B%E3%80%82" 
+                           target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" aria-label="透過 WhatsApp 立即查詢網上行寬頻優惠">
+                            💬 WhatsApp 專人即時報價
+                        </a>
+                        <a href="#plans" class="btn btn-outline" style="background: #fff;">
+                            查看月費計劃表
+                        </a>
+                    </div>
+                </div>
+
+                <aside class="hero-card" aria-label="本月限定優惠重點">
+                    <h2>🔥 本月登記獨家禮遇</h2>
+                    <ul class="hero-highlights">
+                        <li><span class="check-icon" aria-hidden="true">✔</span> 豁免高達 $680 標準安裝費</li>
+                        <li><span class="check-icon" aria-hidden="true">✔</span> 送 $1,000 搬遷費豁免保障</li>
+                        <li><span class="check-icon" aria-hidden="true">✔</span> 升級 Wi-Fi 6 / Wi-Fi 7 雙頻路由器</li>
+                        <li><span class="check-icon" aria-hidden="true">✔</span> 新裝或轉台享額外月費回贈／超市禮券</li>
+                        <li><span class="check-icon" aria-hidden="true">✔</span> 支援預早登記，合約到期前無縫銜接</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 2. 服務介紹 (4 項主要服務) -->
+        <section id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>一站式家居電訊服務</h2>
+                    <p>由網上行寬頻光纖入屋、全屋 Wi-Fi 覆蓋到智能家居設備，為你解決所有網絡疑難</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">🚀</div>
+                        <h3>網上行寬頻 1000M 光纖入屋</h3>
+                        <p>適合一般 2 至 4 人香港家庭。獨立光纖直入單位，上下載對等 1000Mbps，流暢應付多部手機、平板及智能電視同時串流。</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">⚡</div>
+                        <h3>網上行寬頻 2500M 極速光纖</h3>
+                        <p>專為多裝置家庭、電競玩家及在家工作者而設。頻寬比傳統 1000M 提升 2.5 倍，多人同時下載大型檔案或 4K 直播依然零延遲。</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">📶</div>
+                        <h3>全屋 Mesh Wi-Fi 規劃</h3>
+                        <p>針對香港常見主力牆、長走廊及複式單位訊號盲點，提供專業路由器選購及擺位建議，確保睡房、廁所及廚房均接收滿格訊號。</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">🏠</div>
+                        <h3>智能家居及娛樂組合</h3>
+                        <p>配合高速光纖網絡，提供智能安防鏡頭、長者看護感應器及精選體育／影視娛樂盒子組合，全面提升居家生活質素。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 屋企網速需求建議小測試 -->
+        <section id="speed-quiz">
+            <div class="container">
+                <div class="section-header">
+                    <h2>屋企網速需求建議小測試</h2>
+                    <p>揀選家庭人數、主要上網用途同單位間隔，10 秒幫你配對最合適網上行寬頻計劃</p>
+                </div>
+
+                <div class="quiz-card" aria-label="屋企網速需求建議小測試">
+                    <!-- 問題 1：家庭人數 -->
+                    <div class="quiz-step">
+                        <div class="quiz-step-title">1. 屋企大約有幾多人一齊上網？</div>
+                        <div class="quiz-options" role="group" aria-label="選擇家庭人數">
+                            <button type="button" class="quiz-option-btn selected" data-quiz-group="people" data-value="1-2">1 - 2 人</button>
+                            <button type="button" class="quiz-option-btn" data-quiz-group="people" data-value="3-4">3 - 4 人</button>
+                            <button type="button" class="quiz-option-btn" data-quiz-group="people" data-value="5+">5 人或以上</button>
+                        </div>
+                    </div>
+
+                    <!-- 問題 2：主要用途 -->
+                    <div class="quiz-step">
+                        <div class="quiz-step-title">2. 屋企最常做邊類上網活動？</div>
+                        <div class="quiz-options" role="group" aria-label="選擇主要上網用途">
+                            <button type="button" class="quiz-option-btn selected" data-quiz-group="usage" data-value="basic">日常瀏覽、睇片、社交媒體</button>
+                            <button type="button" class="quiz-option-btn" data-quiz-group="usage" data-value="wfh">在家工作 (WFH)、視像會議、網課</button>
+                            <button type="button" class="quiz-option-btn" data-quiz-group="usage" data-value="gaming">打機電競、4K 串流、下載大檔案</button>
+                        </div>
+                    </div>
+
+                    <!-- 問題 3：單位面積／間隔 -->
+                    <div class="quiz-step" style="margin-bottom: 0;">
+                        <div class="quiz-step-title">3. 單位面積或 Wi-Fi 覆蓋情況？</div>
+                        <div class="quiz-options" role="group" aria-label="選擇單位覆蓋情況">
+                            <button type="button" class="quiz-option-btn selected" data-quiz-group="layout" data-value="compact">開放式 / 單房 / 細單位</button>
+                            <button type="button" class="quiz-option-btn" data-quiz-group="layout" data-value="multi">兩房或以上 / 有主力牆或訊號盲點</button>
+                        </div>
+                    </div>
+
+                    <!-- 建議結果顯示區 -->
+                    <div class="quiz-result-box" id="quizResultBox" role="status" aria-live="polite">
+                        <span class="quiz-result-badge" id="quizBadge">建議方案</span>
+                        <h3 class="quiz-result-title" id="quizTitle">網上行寬頻 1000M 光纖寬頻</h3>
+                        <p class="quiz-result-desc" id="quizDesc">適合 1 至 2 人日常瀏覽、睇片及一般上網，性價比高且連線穩定。</p>
+                        <div class="quiz-result-actions">
+                            <a href="#plans" id="quizPlanLink" class="btn btn-primary">查看對應月費</a>
+                            <a href="https://wa.me/85254360188" id="quizWaLink" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                                💬 WhatsApp 查詢此建議方案
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 價錢／計劃 (可按屋苑類型篩選) -->
+        <section id="plans">
+            <div class="container">
+                <div class="section-header">
+                    <h2>熱門網上行寬頻月費計劃</h2>
+                    <p>請選擇你嘅居住屋苑類型，即時查看專屬優惠月費及包含禮遇：</p>
+                </div>
+
+                <!-- 屋苑類型篩選按鈕列 -->
+                <div class="filter-bar" role="group" aria-label="按屋苑類型篩選月費計劃">
+                    <button type="button" class="filter-btn active" data-housing="all" aria-pressed="true">全部計劃</button>
+                    <button type="button" class="filter-btn" data-housing="private" aria-pressed="false">🏢 私人屋苑</button>
+                    <button type="button" class="filter-btn" data-housing="hos" aria-pressed="false">🏘️ 居屋 / 夾屋</button>
+                    <button type="button" class="filter-btn" data-housing="public" aria-pressed="false">🏠 公共屋邨</button>
+                </div>
+
+                <div class="filter-status-banner" id="filterBanner" role="status" aria-live="polite">
+                    目前顯示：<strong>全部屋苑類型</strong>參考優惠（點擊上方按鈕可切換公屋／居屋／私樓專屬月費）
+                </div>
+
+                <div class="table-wrapper" role="region" aria-label="寬頻月費計劃比較表" tabindex="0">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">服務計劃</th>
+                                <th scope="col">最高下載／上載速度</th>
+                                <th scope="col">適合家庭類型</th>
+                                <th scope="col">參考平均月費</th>
+                                <th scope="col">包含禮遇及設備</th>
+                                <th scope="col">即時查詢</th>
+                            </tr>
+                        </thead>
+                        <tbody id="plansTableBody">
+                            <!-- 計劃 1 -->
+                            <tr data-supported="all,private,hos,public"
+                                data-price-all="$98 起"
+                                data-price-private="$118 起"
+                                data-price-hos="$108 起"
+                                data-price-public="$98 起"
+                                data-perk-all="免安裝費 + 免費借用光纖數據機"
+                                data-perk-private="免標準安裝費 + $1,000 搬遷費豁免保障"
+                                data-perk-hos="免安裝費 + 指定屋苑額外超市禮券"
+                                data-perk-public="公屋特惠價 + 免安裝費 + 豁免按金">
+                                <td>
+                                    <strong>網上行寬頻 1000M 光纖寬頻</strong>
+                                    <span class="plan-badge">性價比之選</span>
+                                    <div class="housing-tag-container">
+                                        <span class="housing-tag">私樓 / 居屋 / 公屋適用</span>
+                                    </div>
+                                </td>
+                                <td>1000Mbps / 1000Mbps</td>
+                                <td>2 - 4 人家庭、日常煲劇上網</td>
+                                <td>
+                                    <span class="price-tag">$98 起</span>
+                                    <span class="price-sub">（24 / 36 個月合約）</span>
+                                </td>
+                                <td class="perk-cell">免安裝費 + 免費借用光纖數據機</td>
+                                <td>
+                                    <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%201000M%20%E5%85%89%E7%BA%96%E5%AF%AC%E9%A0%BB%E8%A8%88%E5%8A%83%E3%80%82" 
+                                       data-plan-name="網上行寬頻 1000M 光纖寬頻"
+                                       target="_blank" rel="noopener noreferrer" class="btn btn-primary plan-wa-btn" style="padding: 8px 14px; font-size: 0.9rem;">
+                                        查詢此計劃
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <!-- 計劃 2 -->
+                            <tr data-supported="all,private,hos,public"
+                                data-price-all="$128 起"
+                                data-price-private="$148 起"
+                                data-price-hos="$138 起"
+                                data-price-public="$128 起"
+                                data-perk-all="免安裝費 + 指定品牌 Wi-Fi 6 雙頻路由器"
+                                data-perk-private="免安裝費 + Wi-Fi 6 雙頻路由器 + 專人上門安裝"
+                                data-perk-hos="免安裝費 + Wi-Fi 6 路由器 + 轉台月費回贈"
+                                data-perk-public="公屋連機優惠 + Wi-Fi 6 路由器 + 免安裝費">
+                                <td>
+                                    <strong>網上行寬頻 1000M + Wi-Fi 6 路由器組合</strong>
+                                    <div class="housing-tag-container">
+                                        <span class="housing-tag">私樓 / 居屋 / 公屋適用</span>
+                                    </div>
+                                </td>
+                                <td>1000Mbps / 1000Mbps</td>
+                                <td>需要更換新 Router、兩房或三房單位</td>
+                                <td>
+                                    <span class="price-tag">$128 起</span>
+                                    <span class="price-sub">（24 / 36 個月合約）</span>
+                                </td>
+                                <td class="perk-cell">免安裝費 + 指定品牌 Wi-Fi 6 雙頻路由器</td>
+                                <td>
+                                    <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%201000M%20%2B%20Wi-Fi%206%20%E8%B7%AF%E7%94%B1%E5%99%A8%E7%B5%84%E5%90%88%E3%80%82" 
+                                       data-plan-name="網上行寬頻 1000M + Wi-Fi 6 路由器組合"
+                                       target="_blank" rel="noopener noreferrer" class="btn btn-primary plan-wa-btn" style="padding: 8px 14px; font-size: 0.9rem;">
+                                        查詢此計劃
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <!-- 計劃 3 -->
+                            <tr data-supported="all,private,hos,public"
+                                data-price-all="$158 起"
+                                data-price-private="$178 起"
+                                data-price-hos="$168 起"
+                                data-price-public="$158 起"
+                                data-perk-all="免安裝費 + 2.5G 專屬光纖機 + $1,000 搬遷保障"
+                                data-perk-private="免安裝費 + 2.5G 光纖機 + $1,000 搬遷保障 + 禮券回贈"
+                                data-perk-hos="免安裝費 + 2.5G 光纖機 + 居屋轉台額外月費減免"
+                                data-perk-public="公屋極速優惠 + 2.5G 光纖機 + 免安裝費">
+                                <td>
+                                    <strong>網上行寬頻 2500M 極速光纖寬頻</strong>
+                                    <span class="plan-badge">人氣推薦</span>
+                                    <div class="housing-tag-container">
+                                        <span class="housing-tag">私樓 / 居屋 / 公屋適用</span>
+                                    </div>
+                                </td>
+                                <td>2500Mbps / 2500Mbps</td>
+                                <td>4 人以上家庭、電競、4K 串流、WFH</td>
+                                <td>
+                                    <span class="price-tag">$158 起</span>
+                                    <span class="price-sub">（24 / 36 個月合約）</span>
+                                </td>
+                                <td class="perk-cell">免安裝費 + 2.5G 專屬光纖機 + $1,000 搬遷保障</td>
+                                <td>
+                                    <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%202500M%20%E6%A5%B5%E9%80%9F%E5%85%89%E7%BA%96%E5%AF%AC%E9%A0%BB%E8%A8%88%E5%8A%83%E3%80%82" 
+                                       data-plan-name="網上行寬頻 2500M 極速光纖寬頻"
+                                       target="_blank" rel="noopener noreferrer" class="btn btn-primary plan-wa-btn" style="padding: 8px 14px; font-size: 0.9rem;">
+                                        查詢此計劃
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <!-- 計劃 4 (主打私樓及居屋大單位) -->
+                            <tr data-supported="all,private,hos"
+                                data-price-all="$198 起"
+                                data-price-private="$208 起"
+                                data-price-hos="$198 起"
+                                data-price-public="$198 起"
+                                data-perk-all="免安裝費 + 高效能 Mesh Wi-Fi 系統 + 專人設定"
+                                data-perk-private="免安裝費 + 雙頻/三頻 Mesh Wi-Fi 套裝 + 師傅上門定位設定"
+                                data-perk-hos="免安裝費 + Mesh Wi-Fi 套裝 + $1,000 搬遷保障"
+                                data-perk-public="免安裝費 + Mesh Wi-Fi 套裝">
+                                <td>
+                                    <strong>網上行寬頻 2500M + Mesh Wi-Fi 全屋覆蓋</strong>
+                                    <div class="housing-tag-container">
+                                        <span class="housing-tag">私人屋苑 / 居屋大單位首選</span>
+                                    </div>
+                                </td>
+                                <td>2500Mbps / 2500Mbps</td>
+                                <td>兩房至三房大單位、多主力牆間隔、智能家居</td>
+                                <td>
+                                    <span class="price-tag">$198 起</span>
+                                    <span class="price-sub">（24 / 36 個月合約）</span>
+                                </td>
+                                <td class="perk-cell">免安裝費 + 高效能 Mesh Wi-Fi 系統 + 專人設定</td>
+                                <td>
+                                    <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%202500M%20%2B%20Mesh%20Wi-Fi%20%E8%A8%88%E5%8A%83%E3%80%82" 
+                                       data-plan-name="網上行寬頻 2500M + Mesh Wi-Fi 全屋覆蓋"
+                                       target="_blank" rel="noopener noreferrer" class="btn btn-primary plan-wa-btn" style="padding: 8px 14px; font-size: 0.9rem;">
+                                        查詢此計劃
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note">* 註：以上價錢僅供參考，不同屋苑及轉台客戶可享額外隱藏折扣或禮券回贈，歡迎提供屋苑名稱作準確報價。</p>
+            </div>
+        </section>
+
+        <!-- 4. 關於我／公司 -->
+        <section id="about">
+            <div class="container">
+                <div class="about-box">
+                    <div class="about-content">
+                        <h3>關於電訊一站式登記站</h3>
+                        <p>我們深明香港家庭對穩定網絡的依賴。無論是小朋友網上學習、父母煲劇，還是你日常在家工作及打機，斷線或慢速都會帶來極大困擾。</p>
+                        <p>透過<strong>電訊一站式登記站</strong>及<strong>網上行寬頻</strong>方案，你可享<strong>一對一專人跟進服務</strong>——由查詢大廈光纖覆蓋、建議最抵合約方案、預約師傅上門拉線，到安裝後的路由器設定支援，全程貼心跟進，幫你慳錢又慳時間。</p>
+                        <a href="#contact" class="btn btn-primary">聯絡專員免費評估</a>
+                    </div>
+
+                    <div class="stats-grid" aria-label="服務數據亮點">
+                        <div class="stat-item">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">全港主要屋苑覆蓋率</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15 分鐘</span>
+                            <span class="stat-label">WhatsApp 平均極速回覆</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">$0</span>
+                            <span class="stat-label">指定計劃標準安裝費</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">365 日</span>
+                            <span class="stat-label">合約期內貼心售後跟進</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 常見問題 (5 條 FAQ) -->
+        <section id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2>常見問題 (FAQ)</h2>
+                    <p>解答你對網上行寬頻安裝、轉台及速度選擇的疑問</p>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>1. 1000M 同 2500M 光纖寬頻有咩分別？我屋企應該點揀？</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>1000M 適合一般 2 至 4 人家庭日常上網、睇 YouTube 或 Netflix。如果屋企有 4 人以上同時使用、經常需要下載大型遊戲、有 4K 直播需要，或者想配合最新 Wi-Fi 6E / Wi-Fi 7 路由器發揮極致網速，2500M 嘅多工處理能力會明顯更流暢，而且月費差距不大。</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>2. 我現有寬頻仲有幾個月先到期，可以提早登記新優惠嗎？</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>絕對可以！你可以提早最多 90 至 180 日鎖定最新轉台優惠，並指定喺舊合約到期前幾日先正式上門安裝及生效，確保中間唔會「斷網」，亦唔會出現雙重收費嘅情況。</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>3. 申請 2500M 寬頻，屋企原本嘅 Router（路由器）仲用唔用到？</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>舊款路由器一般只有 1000M (1Gbps) 網絡插口，雖然插落 2500M 寬頻依然可以正常上網，但最高只會發揮到 1000M 速度。要完全發揮 2500M 威力，建議配合具備 2.5G WAN 埠嘅 Wi-Fi 6 或 Wi-Fi 7 路由器，我哋亦可提供連路由器優惠組合。</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>4. 登記後最快幾時可以安排師傅上門安裝？</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>如果大廈已經有現成光纖網絡覆蓋，一般最快可以喺登記後 2 至 3 個工作天內安排師傅上門安裝，星期六及公眾假期前夕亦有安裝時段可供選擇（視乎師傅檔期而定）。</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>5. 如果合約期內需要搬屋，寬頻點算？</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>只要新居地址同樣有光纖網絡覆蓋，我哋嘅指定計劃均附送「搬遷費豁免保障」（價值高達 $1,000），只需提前通知我哋安排師傅到新屋拉線即可，無需重新簽訂昂貴新約。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 聯絡我區塊 -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>立即查詢屋苑覆蓋及優惠</h2>
+                    <p>留下聯絡資料或直接 WhatsApp 我們，專人將盡快為你核對網上行寬頻最新優惠</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- 左側：聯絡方式及地圖 -->
+                    <div class="contact-info-card">
+                        <h3>直接聯絡方式</h3>
+
+                        <div class="contact-item">
+                            <span aria-hidden="true" style="font-size: 1.3rem;">💬</span>
+                            <div>
+                                <strong>WhatsApp 專線（最快回覆）</strong>
+                                <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E7%B6%B2%E4%B8%8A%E8%A1%8C%E5%AF%AC%E9%A0%BB%E5%84%AA%E6%83%A0%E3%80%82" target="_blank" rel="noopener noreferrer">
+                                    +852 5436 0188（按此直接對話）
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span aria-hidden="true" style="font-size: 1.3rem;">📞</span>
+                            <div>
+                                <strong>查詢熱線</strong>
+                                <a href="tel:+85254360188">+852 5436 0188</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span aria-hidden="true" style="font-size: 1.3rem;">✉️</span>
+                            <div>
+                                <strong>電郵地址</strong>
+                                <a href="mailto:Anthony.TC.Tang@pccw.com">Anthony.TC.Tang@pccw.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span aria-hidden="true" style="font-size: 1.3rem;">📍</span>
+                            <div>
+                                <strong>服務覆蓋及辦事處地址</strong>
+                                <span>香港九龍葵涌及全港十八區上門安裝支援</span>
+                            </div>
+                        </div>
+
+                        <!-- 嵌入式地圖 (九龍葵涌示範位置) -->
+                        <div class="map-placeholder">
+                            <iframe 
+                                title="香港葵涌服務中心地圖位置"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=114.1220%2C22.3520%2C114.1380%2C22.3620&amp;layer=mapnik&amp;marker=22.3570%2C114.1300" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- 右側：聯絡表單 (自動帶入資料開啟 WhatsApp 54360188) -->
+                    <form class="contact-form" id="inquiryForm" aria-label="寬頻優惠查詢表單">
+                        <h3>免費屋苑覆蓋及格價表單</h3>
+                        <p>填寫以下資料並提交，系統會自動帶入內容並開啟 WhatsApp 傳送至 <strong>5436 0188</strong>：</p>
+
+                        <div class="form-group">
+                            <label for="userName">稱呼 <span style="color: #d93025;">*</span></label>
+                            <input type="text" id="userName" name="userName" placeholder="例如：陳先生 / 李小姐" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userPhone">聯絡電話 / WhatsApp 號碼 <span style="color: #d93025;">*</span></label>
+                            <input type="tel" id="userPhone" name="userPhone" placeholder="例如：9123 4567" required pattern="[0-9\s\-\+]{8,15}">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="housingTypeSelect">屋苑類型</label>
+                            <select id="housingTypeSelect" name="housingTypeSelect">
+                                <option value="私人屋苑">私人屋苑</option>
+                                <option value="居屋 / 夾屋">居屋 / 夾屋</option>
+                                <option value="公共屋邨">公共屋邨</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="estateName">安裝地區及屋苑／大廈名稱 <span style="color: #d93025;">*</span></label>
+                            <input type="text" id="estateName" name="estateName" placeholder="例如：葵涌新葵芳花園 / 太古城" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="planSelect">感興趣嘅服務計劃</label>
+                            <select id="planSelect" name="planSelect">
+                                <option value="網上行寬頻 1000M 光纖寬頻">網上行寬頻 1000M 光纖寬頻</option>
+                                <option value="網上行寬頻 2500M 極速光纖寬頻" selected>網上行寬頻 2500M 極速光纖寬頻</option>
+                                <option value="網上行寬頻 + Wi-Fi 6/7 路由器組合">網上行寬頻 + Wi-Fi 6/7 路由器組合</option>
+                                <option value="轉台優惠比較 / 唔確定點揀">轉台優惠比較 / 唔確定點揀</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userNote">備註（選填，例如現有寬頻合約到期日）</label>
+                            <textarea id="userNote" name="userNote" rows="3" placeholder="例如：下個月底合約到期，想了解轉台回贈"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+                            💬 提交並開啟 WhatsApp (5436 0188)
+                        </button>
+
+                        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer>
+        <div class="container">
+            <p><strong>電訊一站式登記站・網上行寬頻優惠查詢</strong></p>
+            <p>服務範圍：港島、九龍、新界各區私人屋苑、居屋及公共屋邨</p>
+            <p>&copy; 2026 電訊一站式登記站 版權所有。網頁資料及價格僅供參考，受有關條款及細則約束。</p>
+        </div>
+    </footer>
+
+    <!-- 右下角懸浮 WhatsApp 按鈕 -->
+    <a href="https://wa.me/85254360188?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E7%B6%B2%E4%B8%8A%E8%A1%8C%E5%AF%AC%E9%A0%BB%201000M%20/%202500M%20%E5%84%AA%E6%83%A0%E3%80%82" 
+       target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="WhatsApp 即時查詢">
+        <span aria-hidden="true">💬</span> WhatsApp 查詢
+    </a>
+
+    <!-- JavaScript 互動功能 -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const whatsappNumber = '85254360188';
+
+            // 1. 手機版漢堡選單切換
+            const menuBtn = document.getElementById('menuBtn');
+            const navLinks = document.getElementById('navLinks');
+
+            menuBtn.addEventListener('click', function () {
+                const isOpen = navLinks.classList.toggle('open');
+                menuBtn.setAttribute('aria-expanded', isOpen);
+                menuBtn.textContent = isOpen ? '✕' : '☰';
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                    menuBtn.textContent = '☰';
+                });
+            });
+
+            // 2. 屋企網速需求建議小測試
+            const quizState = {
+                people: '1-2',
+                usage: 'basic',
+                layout: 'compact'
+            };
+
+            const quizButtons = document.querySelectorAll('.quiz-option-btn');
+            const quizBadge = document.getElementById('quizBadge');
+            const quizTitle = document.getElementById('quizTitle');
+            const quizDesc = document.getElementById('quizDesc');
+            const quizPlanLink = document.getElementById('quizPlanLink');
+            const quizWaLink = document.getElementById('quizWaLink');
+            const planSelect = document.getElementById('planSelect');
+
+            function updateQuizRecommendation() {
+                let rec = {
+                    badge: '建議方案：基礎穩定',
+                    title: '網上行寬頻 1000M 光纖寬頻',
+                    desc: '適合 1 至 2 人日常瀏覽、睇片及一般上網，性價比高且連線穩定。',
+                    planValue: '網上行寬頻 1000M 光纖寬頻',
+                    targetAnchor: '#plans'
+                };
+
+                if (quizState.layout === 'multi' && (quizState.people === '5+' || quizState.usage === 'gaming' || quizState.usage === 'wfh')) {
+                    rec = {
+                        badge: '建議方案：全屋極速無死角',
+                        title: '網上行寬頻 2500M + Mesh Wi-Fi 全屋覆蓋',
+                        desc: '多裝置同時高用量加上兩房或以上／多主力牆間隔，建議 2500M 配搭 Mesh Wi-Fi 消除訊號盲點。',
+                        planValue: '網上行寬頻 + Wi-Fi 6/7 路由器組合',
+                        targetAnchor: '#plans'
+                    };
+                } else if (quizState.people === '5+' || quizState.usage === 'gaming' || quizState.usage === 'wfh') {
+                    rec = {
+                        badge: '建議方案：高速多工處理',
+                        title: '網上行寬頻 2500M 極速光纖寬頻',
+                        desc: '多人同時連線、WFH 視像會議或電競／4K 串流，2500M 頻寬更充裕，減少塞車及延遲。',
+                        planValue: '網上行寬頻 2500M 極速光纖寬頻',
+                        targetAnchor: '#plans'
+                    };
+                } else if (quizState.layout === 'multi') {
+                    rec = {
+                        badge: '建議方案：強化室內覆蓋',
+                        title: '網上行寬頻 1000M + Wi-Fi 6 路由器組合',
+                        desc: '日常上網用量適中，但單位有多間隔或舊 Router 訊號較弱，升級 Wi-Fi 6 路由器有助改善覆蓋。',
+                        planValue: '網上行寬頻 + Wi-Fi 6/7 路由器組合',
+                        targetAnchor: '#plans'
+                    };
+                } else if (quizState.people === '3-4') {
+                    rec = {
+                        badge: '建議方案：家庭主流之選',
+                        title: '網上行寬頻 1000M 光纖寬頻',
+                        desc: '一般 3 至 4 人家庭日常上網、串流影視及手機連線，1000M 光纖已可應付大部分日常需求。',
+                        planValue: '網上行寬頻 1000M 光纖寬頻',
+                        targetAnchor: '#plans'
+                    };
+                }
+
+                quizBadge.textContent = rec.badge;
+                quizTitle.textContent = rec.title;
+                quizDesc.textContent = rec.desc;
+                quizPlanLink.href = rec.targetAnchor;
+
+                const waMsg = `你好，我做咗「屋企網速需求建議小測試」，系統建議我揀「${rec.title}」（人數：${quizState.people}人，用途：${quizState.usage}，間隔：${quizState.layout}），想查詢網上行寬頻最新優惠。`;
+                quizWaLink.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(waMsg)}`;
+
+                if (planSelect) {
+                    const matchedOption = Array.from(planSelect.options).find(opt => opt.value === rec.planValue);
+                    if (matchedOption) {
+                        planSelect.value = rec.planValue;
+                    }
+                }
+            }
+
+            quizButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const group = btn.getAttribute('data-quiz-group');
+                    const value = btn.getAttribute('data-value');
+
+                    quizState[group] = value;
+
+                    document.querySelectorAll(`.quiz-option-btn[data-quiz-group="${group}"]`).forEach(b => {
+                        b.classList.remove('selected');
+                    });
+                    btn.classList.add('selected');
+
+                    updateQuizRecommendation();
+                });
+            });
+
+            updateQuizRecommendation();
+
+            // 3. 屋苑類型篩選月費計劃功能
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const planRows = document.querySelectorAll('#plansTableBody tr');
+            const filterBanner = document.getElementById('filterBanner');
+            const housingTypeSelect = document.getElementById('housingTypeSelect');
+
+            const housingLabels = {
+                all: '全部屋苑類型',
+                private: '私人屋苑',
+                hos: '居屋 / 夾屋',
+                public: '公共屋邨'
+            };
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const selectedHousing = btn.getAttribute('data-housing');
+
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active');
+                        b.setAttribute('aria-pressed', 'false');
+                    });
+                    btn.classList.add('active');
+                    btn.setAttribute('aria-pressed', 'true');
+
+                    if (selectedHousing === 'all') {
+                        filterBanner.innerHTML = '目前顯示：<strong>全部屋苑類型</strong>參考優惠（點擊上方按鈕可切換公屋／居屋／私樓專屬月費）';
+                    } else {
+                        filterBanner.innerHTML = `目前顯示：<strong>${housingLabels[selectedHousing]}</strong>專屬參考月費及禮遇`;
+                        housingTypeSelect.value = housingLabels[selectedHousing];
+                    }
+
+                    planRows.forEach(row => {
+                        const supportedList = row.getAttribute('data-supported').split(',');
+                        if (supportedList.includes(selectedHousing)) {
+                            row.style.display = '';
+
+                            const priceTag = row.querySelector('.price-tag');
+                            const newPrice = row.getAttribute(`data-price-${selectedHousing}`);
+                            if (priceTag && newPrice) {
+                                priceTag.textContent = newPrice;
+                            }
+
+                            const perkCell = row.querySelector('.perk-cell');
+                            const newPerk = row.getAttribute(`data-perk-${selectedHousing}`);
+                            if (perkCell && newPerk) {
+                                perkCell.textContent = newPerk;
+                            }
+
+                            const waBtn = row.querySelector('.plan-wa-btn');
+                            const planName = waBtn.getAttribute('data-plan-name');
+                            const housingPrefix = selectedHousing === 'all' ? '' : `【${housingLabels[selectedHousing]}】`;
+                            const waText = `你好，我想查詢 ${housingPrefix}${planName} 優惠。`;
+                            waBtn.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(waText)}`;
+                        } else {
+                            row.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // 4. FAQ 手風琴摺疊功能 (支援無障礙 aria-expanded)
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const btn = item.querySelector('.faq-question');
+                btn.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    });
+
+                    if (!isActive) {
+                        item.classList.add('active');
+                        btn.setAttribute('aria-expanded', 'true');
+                    }
+                });
+            });
+
+            // 5. 聯絡表單提交後自動帶入資料並開啟 WhatsApp (54360188)
+            const inquiryForm = document.getElementById('inquiryForm');
+            const formFeedback = document.getElementById('formFeedback');
+
+            inquiryForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                const name = document.getElementById('userName').value.trim();
+                const phone = document.getElementById('userPhone').value.trim();
+                const housingType = document.getElementById('housingTypeSelect').value;
+                const estate = document.getElementById('estateName').value.trim();
+                const plan = document.getElementById('planSelect').value;
+                const note = document.getElementById('userNote').value.trim();
+
+                const messageLines = [
+                    '你好，我想透過「電訊一站式登記站」查詢網上行寬頻計劃及屋苑覆蓋優惠：',
+                    `• 稱呼：${name}`,
+                    `• 聯絡電話：${phone}`,
+                    `• 屋苑類型：${housingType}`,
+                    `• 屋苑／大廈：${estate}`,
+                    `• 感興趣計劃：${plan}`
+                ];
+
+                if (note) {
+                    messageLines.push(`• 備註：${note}`);
+                }
+
+                const encodedText = encodeURIComponent(messageLines.join('\n'));
+                const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedText}`;
+
+                formFeedback.innerHTML = `
+                    ✅ 已為你整理查詢資料！如果未自動開啟 WhatsApp，請按以下按鈕直接傳送：<br>
+                    <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                        💬 立即開啟 WhatsApp 傳送俾 5436 0188
+                    </a>
+                `;
+                formFeedback.style.display = 'block';
+
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            });
+        });
+    </script>
+</body>
+</html>
